@@ -6,14 +6,15 @@ sites:
     url: https://myaqualog.com
     icon: https://myaqualog.com/favicon.ico
   - name: StoryVision
-    url: https://storyvision.vercel.app
-    icon: https://storyvision.vercel.app/favicon.ico
+    url: https://storyvision-tawny.vercel.app
+    icon: https://storyvision-tawny.vercel.app/favicon.ico
   - name: Hire Ready
     url: https://imhireready.com
     icon: https://imhireready.com/favicon.ico
   - name: Testimoniq
     url: https://testimoniq.com
     icon: https://testimoniq.com/favicon.ico
+    __dangerous__body_down_if_text_missing: "Testimoniq"
   - name: ExplainThisCode
     url: https://explainthiscode.ai
     icon: https://explainthiscode.ai/favicon.ico
@@ -59,9 +60,11 @@ sites:
   - name: Mythos Atlas
     url: https://mythosatlas.com
     icon: https://mythosatlas.com/favicon.ico
+    __dangerous__body_down_if_text_missing: "Mythos Atlas"
   - name: GoodShape
     url: https://goodshape.app
     icon: https://goodshape.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "GoodShape"
   - name: Rocket Vitals
     url: https://rocketvitals.com
     icon: https://rocketvitals.com/favicon.ico
@@ -87,8 +90,8 @@ sites:
     url: https://canvas-flow.vercel.app
     icon: https://canvas-flow.vercel.app/favicon.ico
   - name: CodeCraft Dev
-    url: https://codecraft-dev.vercel.app
-    icon: https://codecraft-dev.vercel.app/favicon.ico
+    url: https://codecraft-dev-one.vercel.app
+    icon: https://codecraft-dev-one.vercel.app/favicon.ico
   - name: Dare U Radio
     url: https://dareuradio.com
     icon: https://dareuradio.com/favicon.ico
@@ -112,7 +115,76 @@ sites:
   - name: Kindred
     url: https://quantum-forge-self.vercel.app
   - name: Scripture Lens
-    url: https://scripture-lens-fawn.vercel.app
+    url: https://everyjot.org
+  - name: Guts and Glory
+    url: https://guts-and-glory.vercel.app
+    icon: https://guts-and-glory.vercel.app/favicon.ico
+  - name: RemedyLog
+    url: https://remedylog.vercel.app
+    icon: https://remedylog.vercel.app/favicon.ico
+  - name: Ghost Drift
+    url: https://ghost-drift.vercel.app
+    icon: https://ghost-drift.vercel.app/favicon.ico
+  - name: Ocean Simulator
+    url: https://ocean-simulator-silk.vercel.app
+    icon: https://ocean-simulator-silk.vercel.app/favicon.ico
+  - name: Bible Atlas
+    url: https://bible-atlas-five.vercel.app
+    icon: https://bible-atlas-five.vercel.app/favicon.ico
+  - name: Time Slip Search
+    url: https://timeslipsearch.vercel.app
+    icon: https://timeslipsearch.vercel.app/favicon.ico
+  - name: Security Trainer
+    url: https://security-trainer.vercel.app
+    icon: https://security-trainer.vercel.app/favicon.ico
+  - name: Vitrine
+    url: https://vitrine-nu-five.vercel.app
+    icon: https://vitrine-nu-five.vercel.app/favicon.ico
+  - name: PASS Game
+    url: https://pass-game-six.vercel.app
+    icon: https://pass-game-six.vercel.app/favicon.ico
+  - name: Critter Vale
+    url: https://critter-vale.vercel.app
+    icon: https://critter-vale.vercel.app/favicon.ico
+  - name: Trace
+    url: https://trace-seven-ashen.vercel.app
+    icon: https://trace-seven-ashen.vercel.app/favicon.ico
+  - name: App Idea Miner
+    url: https://app-idea-miner.vercel.app
+    icon: https://app-idea-miner.vercel.app/favicon.ico
+  - name: MCP Server Studio
+    url: https://mcp-server-studio.vercel.app
+    icon: https://mcp-server-studio.vercel.app/favicon.ico
+  - name: Encryption Visualizer
+    url: https://encryption-visualizer-zeta.vercel.app
+    icon: https://encryption-visualizer-zeta.vercel.app/favicon.ico
+  - name: Accessibility Checker
+    url: https://precision-contrast.vercel.app
+    icon: https://precision-contrast.vercel.app/favicon.ico
+  - name: Apoc BnB
+    url: https://apoc-bnb.vercel.app
+    icon: https://apoc-bnb.vercel.app/favicon.ico
+  - name: Consent Compass
+    url: https://consent-compass.vercel.app
+    icon: https://consent-compass.vercel.app/favicon.ico
+  - name: Constellation Events
+    url: https://constellation-events.vercel.app
+    icon: https://constellation-events.vercel.app/favicon.ico
+  - name: Pollyglot
+    url: https://pollyglot-topaz.vercel.app
+    icon: https://pollyglot-topaz.vercel.app/favicon.ico
+  - name: StepFree
+    url: https://stepfree-alpha.vercel.app
+    icon: https://stepfree-alpha.vercel.app/favicon.ico
+  - name: Tube Digest
+    url: https://tube-digest-ivory.vercel.app
+    icon: https://tube-digest-ivory.vercel.app/favicon.ico
+  - name: Design Spine
+    url: https://design-spine.vercel.app
+    icon: https://design-spine.vercel.app/favicon.ico
+  - name: Color Studio
+    url: https://color-studio-mu.vercel.app
+    icon: https://color-studio-mu.vercel.app/favicon.ico
 
 status-website:
   cname: status.elizabethannstein.com
