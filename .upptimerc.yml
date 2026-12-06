@@ -116,6 +116,10 @@ sites:
     url: https://quantum-forge-self.vercel.app
   - name: Scripture Lens
     url: https://everyjot.org
+    # Bot protection challenges unknown clients; the firewall rule "Allow Upptime monitor"
+    # on Vercel project every-jot bypasses it for this secret user agent (repo secret USER_AGENT).
+    headers:
+      - "User-Agent: $USER_AGENT"
   - name: Guts and Glory
     url: https://guts-and-glory.vercel.app
     icon: https://guts-and-glory.vercel.app/favicon.ico
