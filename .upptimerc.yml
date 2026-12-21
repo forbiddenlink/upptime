@@ -95,12 +95,6 @@ sites:
   - name: Dare U Radio
     url: https://dareuradio.com
     icon: https://dareuradio.com/favicon.ico
-  - name: StanceStream
-    url: https://stancestream.vercel.app
-    icon: https://stancestream.vercel.app/favicon.ico
-  - name: StanceStream API
-    url: https://stancestream.onrender.com/api/health
-    icon: https://stancestream.vercel.app/favicon.ico
   - name: Lumira Gallery
     url: https://lumira-gallery-production.up.railway.app
     icon: https://lumira-gallery-production.up.railway.app/favicon.ico
@@ -132,9 +126,6 @@ sites:
   - name: Ocean Simulator
     url: https://ocean-simulator-silk.vercel.app
     icon: https://ocean-simulator-silk.vercel.app/favicon.ico
-  - name: Bible Atlas
-    url: https://bible-atlas-five.vercel.app
-    icon: https://bible-atlas-five.vercel.app/favicon.ico
   - name: Time Slip Search
     url: https://timeslipsearch.vercel.app
     icon: https://timeslipsearch.vercel.app/favicon.ico

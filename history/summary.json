@@ -566,44 +566,6 @@
     }
   },
   {
-    "name": "StanceStream",
-    "url": "https://stancestream.vercel.app",
-    "icon": "https://stancestream.vercel.app/favicon.ico",
-    "slug": "stance-stream",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 122,
-    "timeDay": 44,
-    "timeWeek": 91,
-    "timeMonth": 124,
-    "timeYear": 122,
-    "dailyMinutesDown": {
-      "2026-12-21": 1
-    }
-  },
-  {
-    "name": "StanceStream API",
-    "url": "https://stancestream.onrender.com/api/health",
-    "icon": "https://stancestream.vercel.app/favicon.ico",
-    "slug": "stance-stream-api",
-    "status": "up",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 278,
-    "timeDay": 183,
-    "timeWeek": 177,
-    "timeMonth": 201,
-    "timeYear": 278,
-    "dailyMinutesDown": {}
-  },
-  {
     "name": "Lumira Gallery",
     "url": "https://lumira-gallery-production.up.railway.app",
     "icon": "https://lumira-gallery-production.up.railway.app/favicon.ico",
@@ -701,11 +663,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/everyjot.org.ico",
     "slug": "scripture-lens",
     "status": "up",
-    "uptime": "97.43%",
+    "uptime": "97.44%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "92.82%",
-    "uptimeYear": "97.43%",
+    "uptimeYear": "97.44%",
     "time": 1032,
     "timeDay": 2332,
     "timeWeek": 1546,
@@ -788,26 +750,6 @@
     "timeMonth": 146,
     "timeYear": 146,
     "dailyMinutesDown": {}
-  },
-  {
-    "name": "Bible Atlas",
-    "url": "https://bible-atlas-five.vercel.app",
-    "icon": "https://bible-atlas-five.vercel.app/favicon.ico",
-    "slug": "bible-atlas",
-    "status": "down",
-    "uptime": "99.59%",
-    "uptimeDay": "92.12%",
-    "uptimeWeek": "98.87%",
-    "uptimeMonth": "99.59%",
-    "uptimeYear": "99.59%",
-    "time": 343,
-    "timeDay": 211,
-    "timeWeek": 306,
-    "timeMonth": 343,
-    "timeYear": 343,
-    "dailyMinutesDown": {
-      "2026-12-21": 113
-    }
   },
   {
     "name": "Time Slip Search",
