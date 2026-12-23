@@ -19,7 +19,15 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 # Hosts that are not a deployed product, so never need a monitor.
-IGNORED_HOSTS = {"github.com", "npmjs.com"}
+# status.elizabethannstein.com is this status page; testthedocs.github.io and
+# llmstxthub.com belong to the upstream projects of forks.
+IGNORED_HOSTS = {
+    "github.com",
+    "llmstxthub.com",
+    "npmjs.com",
+    "status.elizabethannstein.com",
+    "testthedocs.github.io",
+}
 
 
 def host_of(url: str) -> str:

@@ -5,12 +5,15 @@ sites:
   - name: MyAquaLog
     url: https://myaqualog.com
     icon: https://myaqualog.com/favicon.ico
+    __dangerous__body_down_if_text_missing: "MyAquaLog"
   - name: StoryVision
     url: https://storyvision-tawny.vercel.app
     icon: https://storyvision-tawny.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "StoryVision"
   - name: Hire Ready
     url: https://imhireready.com
     icon: https://imhireready.com/favicon.ico
+    __dangerous__body_down_if_text_missing: "HireReady"
   - name: Testimoniq
     url: https://testimoniq.com
     icon: https://testimoniq.com/favicon.ico
@@ -18,12 +21,15 @@ sites:
   - name: ExplainThisCode
     url: https://explainthiscode.ai
     icon: https://explainthiscode.ai/favicon.ico
+    __dangerous__body_down_if_text_missing: "ExplainThisCode"
   - name: UCP Guard
     url: https://ucpguard.com
     icon: https://ucpguard.com/favicon.ico
+    __dangerous__body_down_if_text_missing: "UCP Guard"
   - name: AutomaDocs
     url: https://automadocs.com
     icon: https://automadocs.com/favicon.ico
+    __dangerous__body_down_if_text_missing: "AutomaDocs"
   - name: AutomaDocs API
     url: https://api.automadocs.com/health
     icon: https://automadocs.com/favicon.ico
@@ -38,6 +44,7 @@ sites:
   - name: AutomaDocs Demo
     url: https://automadocs.com/demo
     icon: https://automadocs.com/favicon.ico
+    __dangerous__body_down_if_text_missing: "AutomaDocs"
   # NOT ?strict=1. With strict, this route 503s whenever ANY ONE of anthropic,
   # openai, pinecone or github is having a moment, so the status page reported
   # 61.82% uptime for an app that was serving fine the whole time. A probe should
@@ -57,6 +64,7 @@ sites:
   - name: Portfolio
     url: https://elizabethannstein.com
     icon: https://elizabethannstein.com/favicon.ico
+    __dangerous__body_down_if_text_missing: "Elizabeth Stein"
   - name: Mythos Atlas
     url: https://mythosatlas.com
     icon: https://mythosatlas.com/favicon.ico
@@ -68,36 +76,46 @@ sites:
   - name: Rocket Vitals
     url: https://rocketvitals.com
     icon: https://rocketvitals.com/favicon.ico
+    __dangerous__body_down_if_text_missing: "Rocket Vitals"
   - name: Portfolio Pro
     url: https://www.portfoliopro.dev/api/health/webhook
     icon: https://portfoliopro.dev/favicon.ico
   - name: Finance Quest
     url: https://financequest.fyi
     icon: https://financequest.fyi/favicon.ico
+    __dangerous__body_down_if_text_missing: "Finance Quest"
   - name: Create Surveys
     url: https://create-surveys.com
     icon: https://create-surveys.com/favicon.ico
+    __dangerous__body_down_if_text_missing: "Create Surveys"
   - name: Nova Particles
     url: https://novaparticles.com
     icon: https://novaparticles.com/favicon.ico
+    __dangerous__body_down_if_text_missing: "Nova Particles"
   - name: Personaudit
     url: https://personaudit.com
     icon: https://personaudit.com/favicon.ico
+    __dangerous__body_down_if_text_missing: "Personaudit"
   - name: Contradict Me
     url: https://contradict-me.vercel.app
     icon: https://contradict-me.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "ContradictMe"
   - name: Canvas Flow
-    url: https://canvas-flow.vercel.app
-    icon: https://canvas-flow.vercel.app/favicon.ico
+    url: https://canvas-flow-kappa.vercel.app
+    icon: https://canvas-flow-kappa.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "CanvasFlow"
   - name: CodeCraft Dev
     url: https://codecraft-dev-one.vercel.app
     icon: https://codecraft-dev-one.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "CodeCraft"
   - name: Dare U Radio
     url: https://dareuradio.com
     icon: https://dareuradio.com/favicon.ico
+    __dangerous__body_down_if_text_missing: "DAREU Radio"
   - name: Lumira Gallery
     url: https://lumira-gallery-production.up.railway.app
     icon: https://lumira-gallery-production.up.railway.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "Lumira"
   - name: Miniflux
     url: https://miniflux.elizabethannstein.com/healthcheck
     icon: https://elizabethannstein.com/favicon.ico
@@ -106,10 +124,13 @@ sites:
     icon: https://elizabethannstein.com/favicon.ico
   - name: CarefulShip
     url: https://carefulship.vercel.app
+    __dangerous__body_down_if_text_missing: "Carefulship"
   - name: Kindred
     url: https://quantum-forge-self.vercel.app
+    __dangerous__body_down_if_text_missing: "Kindred"
   - name: Scripture Lens
     url: https://everyjot.org
+    __dangerous__body_down_if_text_missing: "Every Jot"
     # Bot protection challenges unknown clients; the firewall rule "Allow Upptime monitor"
     # on Vercel project every-jot bypasses it for this secret user agent (repo secret USER_AGENT).
     headers:
@@ -117,69 +138,111 @@ sites:
   - name: Guts and Glory
     url: https://guts-and-glory.vercel.app
     icon: https://guts-and-glory.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "Cinematic Meal Planning"
   - name: RemedyLog
     url: https://remedylog.vercel.app
     icon: https://remedylog.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "RemedyLog"
   - name: Ghost Drift
     url: https://ghost-drift.vercel.app
     icon: https://ghost-drift.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "Ghost Drift"
   - name: Ocean Simulator
     url: https://ocean-simulator-silk.vercel.app
     icon: https://ocean-simulator-silk.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "Ocean Ecosystem Simulator"
   - name: Time Slip Search
     url: https://timeslipsearch.vercel.app
     icon: https://timeslipsearch.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "TimeSlipSearch"
   - name: Security Trainer
     url: https://security-trainer.vercel.app
     icon: https://security-trainer.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "Security Trainer"
   - name: Vitrine
     url: https://vitrine-nu-five.vercel.app
     icon: https://vitrine-nu-five.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "Vitrine"
   - name: PASS Game
     url: https://pass-game-six.vercel.app
     icon: https://pass-game-six.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "a solstice interrogation"
   - name: Critter Vale
     url: https://critter-vale.vercel.app
     icon: https://critter-vale.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "Critter Vale"
   - name: Trace
     url: https://trace-seven-ashen.vercel.app
     icon: https://trace-seven-ashen.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "Screenshot to React Component"
   - name: App Idea Miner
     url: https://app-idea-miner.vercel.app
     icon: https://app-idea-miner.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "App-Idea Miner"
   - name: MCP Server Studio
     url: https://mcp-server-studio.vercel.app
     icon: https://mcp-server-studio.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "MCP Server Studio"
   - name: Encryption Visualizer
     url: https://encryption-visualizer-zeta.vercel.app
     icon: https://encryption-visualizer-zeta.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "CryptoViz"
   - name: Accessibility Checker
     url: https://precision-contrast.vercel.app
     icon: https://precision-contrast.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "Precision Contrast"
   - name: Apoc BnB
     url: https://apoc-bnb.vercel.app
     icon: https://apoc-bnb.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "APOC-BNB"
   - name: Consent Compass
     url: https://consent-compass.vercel.app
     icon: https://consent-compass.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "Consent Compass"
   - name: Constellation Events
-    url: https://constellation-events.vercel.app
-    icon: https://constellation-events.vercel.app/favicon.ico
+    url: https://constellationevents.app
+    icon: https://constellationevents.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "Constellation"
   - name: Pollyglot
     url: https://pollyglot-topaz.vercel.app
     icon: https://pollyglot-topaz.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "PollyGlot"
   - name: StepFree
     url: https://stepfree-alpha.vercel.app
     icon: https://stepfree-alpha.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "StepFree"
   - name: Tube Digest
     url: https://tube-digest-ivory.vercel.app
     icon: https://tube-digest-ivory.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "TubeDigest"
   - name: Design Spine
     url: https://design-spine.vercel.app
     icon: https://design-spine.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "Design Spine"
   - name: Color Studio
     url: https://color-studio-mu.vercel.app
     icon: https://color-studio-mu.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "Color Studio"
+  - name: Blackjack Studio
+    url: https://blackjack-game-wine.vercel.app
+    icon: https://blackjack-game-wine.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "Blackjack Studio"
+  - name: Rivet
+    url: https://rivet-one.vercel.app
+    icon: https://rivet-one.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "RIVET"
+  - name: Rootwyrm
+    url: https://rootwyrm.vercel.app
+    icon: https://rootwyrm.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "Rootwyrm"
+  - name: Skill Mapper
+    url: https://skill-mapper-six.vercel.app
+    icon: https://skill-mapper-six.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "Skill Mapper"
+  - name: Space Tourism
+    url: https://space-travel-website-theta.vercel.app
+    icon: https://space-travel-website-theta.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "Space Tourism"
 
 status-website:
   cname: status.elizabethannstein.com
