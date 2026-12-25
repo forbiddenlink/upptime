@@ -242,7 +242,7 @@ sites:
   - name: Space Tourism
     url: https://space-travel-website-theta.vercel.app
     icon: https://space-travel-website-theta.vercel.app/favicon.ico
-    __dangerous__body_down_if_text_missing: "Space Tourism"
+    __dangerous__body_down_if_text_missing: "Stellar Voyages"
 
 status-website:
   cname: status.elizabethannstein.com
