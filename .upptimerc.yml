@@ -121,11 +121,13 @@ sites:
     __dangerous__body_down_if_text_missing: "Carefulship"
   - name: Kindred
     url: https://quantum-forge-self.vercel.app
+    __dangerous__body_down_if_text_missing: "Kindred"
   - name: Kindred Collaboration
     url: https://kindred-collab-production.up.railway.app/health
+    __dangerous__body_down_if_text_missing: "OK"
   - name: Good Stuff Food Truck
     url: https://goodstuff-foodtruck.vercel.app
-    __dangerous__body_down_if_text_missing: "Kindred"
+    __dangerous__body_down_if_text_missing: "Good Stuff"
   - name: Scripture Lens
     url: https://everyjot.org
     __dangerous__body_down_if_text_missing: "Every Jot"
