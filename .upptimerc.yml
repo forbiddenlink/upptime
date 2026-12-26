@@ -237,6 +237,16 @@ sites:
     url: https://space-travel-website-theta.vercel.app
     icon: https://space-travel-website-theta.vercel.app/favicon.ico
     __dangerous__body_down_if_text_missing: "Stellar Voyages"
+  - name: Kibitzer
+    url: https://kibitzer-one.vercel.app
+    icon: https://kibitzer-one.vercel.app/favicon.ico
+    __dangerous__body_down_if_text_missing: "Kibitzer"
+  - name: Bubble Blitz
+    url: https://bubble-blitz-ten.vercel.app
+    __dangerous__body_down_if_text_missing: "Bubble Blitz"
+  - name: Starling Drift
+    url: https://starling-drift.vercel.app
+    __dangerous__body_down_if_text_missing: "Starling Drift"
 
 status-website:
   cname: status.elizabethannstein.com
