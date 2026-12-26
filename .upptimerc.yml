@@ -116,9 +116,6 @@ sites:
     url: https://lumira-gallery-production.up.railway.app
     icon: https://lumira-gallery-production.up.railway.app/favicon.ico
     __dangerous__body_down_if_text_missing: "Lumira"
-  - name: Miniflux
-    url: https://miniflux.elizabethannstein.com/healthcheck
-    icon: https://elizabethannstein.com/favicon.ico
   - name: CarefulShip
     url: https://carefulship.vercel.app
     __dangerous__body_down_if_text_missing: "Carefulship"
