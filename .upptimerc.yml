@@ -119,9 +119,6 @@ sites:
   - name: Miniflux
     url: https://miniflux.elizabethannstein.com/healthcheck
     icon: https://elizabethannstein.com/favicon.ico
-  - name: n8n
-    url: https://n8n.elizabethannstein.com/healthz
-    icon: https://elizabethannstein.com/favicon.ico
   - name: CarefulShip
     url: https://carefulship.vercel.app
     __dangerous__body_down_if_text_missing: "Carefulship"
