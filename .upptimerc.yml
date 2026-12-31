@@ -256,7 +256,6 @@ sites:
 
 status-website:
   cname: status.elizabethannstein.com
-  baseUrl: /
   logoUrl: https://elizabethannstein.com/favicon.ico
   name: Elizabeth Stein - Service Status
   theme: dark
