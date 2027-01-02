@@ -6,10 +6,11 @@ sites:
     url: https://myaqualog.com
     icon: https://myaqualog.com/favicon.ico
     __dangerous__body_down_if_text_missing: "MyAquaLog"
-  - name: StoryVision
-    url: https://storyvision-tawny.vercel.app
-    icon: https://storyvision-tawny.vercel.app/favicon.ico
-    __dangerous__body_down_if_text_missing: "StoryVision"
+  - name: ChapterReel
+    slug: story-vision
+    url: https://chapterreel.com
+    icon: https://chapterreel.com/favicon.ico
+    __dangerous__body_down_if_text_missing: "ChapterReel"
   - name: Hire Ready
     url: https://imhireready.com
     icon: https://imhireready.com/favicon.ico
